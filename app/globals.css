@@ -1,0 +1,187 @@
+:root {
+	--ink: #232766;
+	--paper: #f3f4ff;
+	--sun: #ffc43d;
+	--sky: #0b7f99;
+	--white: #fff;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	background: var(--paper);
+	color: var(--ink);
+	font: 16px/1.6 var(--body), sans-serif;
+}
+
+a {
+	color: inherit;
+}
+
+h1,
+h2 {
+	font-family: var(--head), sans-serif;
+	line-height: 1.2;
+}
+
+header {
+	display: flex;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 12px;
+	padding: 20px max(20px, calc(50% - 480px));
+	background: var(--ink);
+	color: var(--white);
+}
+
+header a {
+	text-decoration: none;
+}
+
+.logo {
+	font: 800 22px var(--head);
+	color: var(--sun);
+}
+
+nav {
+	display: flex;
+	gap: 20px;
+}
+
+main {
+	max-width: 1000px;
+	margin: auto;
+	padding: 0 20px 60px;
+}
+
+.hero {
+	padding: 48px 0 24px;
+}
+
+.hero h1 {
+	max-width: 16ch;
+	margin: 0 0 24px;
+	font-size: clamp(28px, 6vw, 52px);
+}
+
+form {
+	display: flex;
+	gap: 8px;
+	max-width: 520px;
+}
+
+input {
+	flex: 1;
+	min-width: 0;
+	padding: 14px 18px;
+	border: 2px solid var(--ink);
+	border-radius: 8px;
+	font: inherit;
+}
+
+button {
+	padding: 12px 22px;
+	border: 2px solid var(--ink);
+	border-radius: 8px;
+	background: var(--sun);
+	color: var(--ink);
+	font: 700 16px var(--body);
+	cursor: pointer;
+}
+
+.list {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+	gap: 20px;
+	padding: 0;
+	list-style: none;
+}
+
+.ticket {
+	display: flex;
+	height: 100%;
+	overflow: hidden;
+	border-radius: 16px;
+	background: var(--white);
+	text-decoration: none;
+	transition: transform 0.15s;
+}
+
+.ticket:hover {
+	transform: rotate(-1deg);
+}
+
+time {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	min-width: 96px;
+	border-right: 4px dashed var(--paper);
+	background: var(--sun);
+}
+
+time b {
+	font: 800 34px var(--head);
+}
+
+.ticket div {
+	padding: 18px;
+}
+
+.ticket h2 {
+	margin: 0;
+	font-size: 18px;
+}
+
+.ticket p {
+	margin: 8px 0;
+}
+
+.ticket span {
+	margin-right: 14px;
+	color: var(--sky);
+	font-weight: 700;
+}
+
+.ticket em {
+	font-style: normal;
+}
+
+.page {
+	max-width: 65ch;
+	padding-top: 40px;
+}
+
+.when {
+	color: var(--sky);
+	font-weight: 700;
+}
+
+.back {
+	display: inline-block;
+	margin-top: 24px;
+}
+
+.empty {
+	padding: 48px 0;
+	text-align: center;
+}
+
+:focus-visible {
+	outline: 3px solid var(--sky);
+	outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.ticket {
+		transition: none;
+	}
+
+	.ticket:hover {
+		transform: none;
+	}
+}
